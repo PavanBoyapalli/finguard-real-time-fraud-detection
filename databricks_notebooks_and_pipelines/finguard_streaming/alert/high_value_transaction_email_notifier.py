@@ -50,7 +50,7 @@ This is an automated message from FinGuard Transaction Monitoring System.
 
 
 # Get configuration outside the foreach_batch_sink for serialization
-EMAIL_FROM = "pavanboyapalli091@gmail.com"
+EMAIL_FROM = "your_email@gmail.com" #   your email Id
 try:
     APP_PASSWORD = dbutils().secrets().get("finguard-scope", "gmail_api_key")
 except Exception as e:

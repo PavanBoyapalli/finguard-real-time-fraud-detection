@@ -55,7 +55,7 @@ Run the scripts in the following order:
 
 The database is hosted on Neon PostgreSQL.
 
-Configure the PostgreSQL connection securely in your database client or application. Do not commit database connection strings, passwords, or other credentials to GitHub.
+Configure the PostgreSQL connection securely in your database client or application.
 
 **Email Placeholder Configuration:** Before executing the SQL scripts, replace every occurrence of `your_email@gmail.com` with your own email address if you want to use your email for the sample customer records.
 
@@ -64,7 +64,7 @@ Configure the PostgreSQL connection securely in your database client or applicat
 - Use synthetic customer and card data for development and demonstrations.
 - Keep actual customer information and payment-card data out of the repository.
 - Store database credentials outside source code.
-- Replace email placeholders with your own email address only in your local copy. Do not commit personal email addresses to the public repository.
+- Replace email placeholders with your own email address only in your local copy.
 
 ## Technologies
 
