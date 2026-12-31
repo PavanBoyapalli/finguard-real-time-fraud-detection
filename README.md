@@ -50,6 +50,18 @@ FinGuard follows a real-time event-driven data pipeline architecture.
 7. **PostgreSQL:** Provides relational storage for project data.
 8. **Email Notifications:** Sends automated alerts for qualifying fraud-related events.
 
+### Development Environment
+
+All data processing, streaming workflows, fraud detection logic, and notification workflows were developed and executed in **Databricks** using Python, PySpark, and Spark Structured Streaming.
+
+The Kafka producer applications were developed separately in Python, while customer data management is handled through SQL scripts on **Neon PostgreSQL**.
+
+### PostgreSQL and Databricks Integration
+
+Customer profile and reference data is stored in Neon PostgreSQL. Databricks connects to Neon PostgreSQL and reads the customer table to make customer information available for downstream data processing and fraud detection workflows.
+
+Historical customer data initialization and incremental customer updates are managed through PostgreSQL SQL scripts.
+
 ## Technology Stack
 
 | Category | Technologies |
